@@ -1,0 +1,52 @@
+.todo-filters {
+  display: flex;
+  gap: 0.25rem;
+  margin-bottom: 1rem;
+  padding: 0.25rem;
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.todo-filter {
+  flex: 1;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  padding: 0.5rem 0.75rem;
+  background: transparent;
+  color: var(--text-muted);
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+}
+
+.todo-filter:hover {
+  color: var(--text);
+  background: var(--surface-hover);
+}
+
+.todo-filter--active {
+  color: var(--text);
+  background: var(--accent-dim);
+  color: var(--accent);
+}
+
+.todo-filter-count {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.4rem;
+  background: var(--border);
+  color: var(--text-muted);
+  border-radius: 999px;
+}
+
+.todo-filter--active .todo-filter-count {
+  background: var(--accent);
+  color: white;
+}
